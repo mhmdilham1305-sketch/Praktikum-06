@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Layout Example</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: 50px 1fr 50px;
+    grid-template-areas:
+      "nav header header"
+      "nav article aside"
+      "nav footer footer";
+    height: 100vh;
+  }
+
+  nav {
+    grid-area: nav;
+    background-color: #ffb6c1; /* pink */
+    padding: 10px;
+  }
+
+  header {
+    grid-area: header;
+    background-color: #f0e68c; /* khaki/yellow */
+    padding: 10px;
+  }
+
+  article {
+    grid-area: article;
+    background-color: white;
+    padding: 10px;
+  }
+
+  aside {
+    grid-area: aside;
+    background-color: #00ffff; /* cyan */
+    padding: 10px;
+  }
+
+  footer {
+    grid-area: footer;
+    background-color: #f0e68c; /* khaki/yellow */
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <nav>Nav</nav>
+    <header>Header</header>
+    <article>Article</article>
+    <aside>Aside</aside>
+    <footer>Footer</footer>
+  </div>
+</body>
+</html>
